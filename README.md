@@ -1,2 +1,2 @@
 # Konsultatsiya tizimi
-O'qituvchi konsultatsiyasiga yozilish tizimi. DIK1506, 4-topshiriq.
+Talabalar o'qituvchi konsultatsiyasiga onlayn yoziladi. DIK1506, 4-topshiriq.
